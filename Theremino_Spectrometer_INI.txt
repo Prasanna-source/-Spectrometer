@@ -1,0 +1,54 @@
+ Program Params
+===========================================
+ Program Params
+===========================================
+FormMain_Top=          221
+FormMain_Left=         419
+FormMain_Width=        927
+FormMain_Height=       641
+FormMain_WindowState=  2
+Form_VideoInControls_Top=-3
+Form_VideoInControls_Left=1486
+Form_VideoInControls_VisibleAtStart=False
+
+===========================================
+Language=              ENG
+
+ Output file
+===========================================
+FilePath=              C:\Users\HP\Desktop\spectrum analizer
+FileName=              0_10
+FileFormat=            JPG
+JpegQuality=           100
+
+ Tools
+===========================================
+SlotRun=               -1
+SlotStop=              -1
+SlotWriteFile=         -1
+RisingSpeed=           30
+FallingSpeed=          30
+
+ Video Input Params
+===========================================
+VideoInDevice=         1 USB2.0 Camera
+VideoFormat=           YUY2
+VideoSize=             640 x 480
+VideoFPS=              30
+
+ Params
+===========================================
+Flip=                  True
+StartX=                0
+EndX=                  826
+StartY=                40
+SizeY=                 10
+Dips=                  False
+Peaks=                 True
+Colors=                True
+Filter=                30
+MinNm=                 306.8471
+MaxNm=                 1052.237
+TrimPoint1=            436
+TrimPoint2=            546
+SpectrumFileSeparator= 	
